@@ -129,7 +129,7 @@ export default function ServicePage({ params }) {
                 src={service.image}
                 alt={service.imageAlt}
                 fill
-                className="object-cover"
+                className={service.imageFit === 'contain' ? 'object-contain' : 'object-cover'}
                 sizes="(max-width: 768px) 100vw, 50vw"
                 loading="lazy"
               />
