@@ -7,16 +7,16 @@ const pageUrl = `${siteConfig.url}/gallery`
 const ogImage = galleryGroups[0].photos[0]
 
 export const metadata = {
-  title: 'Project Gallery: Handyman Work in Ooltewah, TN',
+  title: 'Project Gallery: Quality Handyman Work in Ooltewah, TN',
   description:
-    'Photos of real tile showers, bathroom vanities, kitchen backsplashes, fireplaces and built-ins by Ark Handyman, serving Ooltewah, Collegedale and Hamilton County, TN.',
+    'Tile, bathroom, kitchen and fireplace projects that show the care Ark Handyman brings to every repair and small job in Ooltewah, Collegedale and Hamilton County, TN.',
   alternates: {
     canonical: '/gallery',
   },
   openGraph: {
     title: 'Project Gallery | Ark Handyman, Ooltewah TN',
     description:
-      'Real photos of bathroom, kitchen, fireplace and built-in projects from a local Hamilton County handyman.',
+      'Projects that show the attention to detail Ark Handyman brings to every job, from small repairs to finishing touches, in Hamilton County, TN.',
     url: pageUrl,
     images: [{ url: ogImage.src, width: ogImage.width, height: ogImage.height, alt: ogImage.alt }],
   },
@@ -37,7 +37,7 @@ const gallerySchema = {
   '@id': `${pageUrl}#gallery`,
   name: 'Ark Handyman Project Gallery',
   description:
-    'Photos of tile, bathroom, kitchen, fireplace and built-in projects by Ark Handyman, a handyman based in Ooltewah, TN serving Hamilton County.',
+    'Tile, bathroom, kitchen, fireplace and built-in projects that show the quality behind Ark Handyman, a handyman based in Ooltewah, TN serving Hamilton County.',
   url: pageUrl,
   about: { '@id': `${siteConfig.url}/#business` },
   provider: { '@id': `${siteConfig.url}/#business` },
@@ -87,8 +87,9 @@ export default function GalleryPage() {
             Project Gallery
           </h1>
           <p className="text-white/80 text-lg max-w-2xl mx-auto">
-            Real photos of finished tile, bathroom, kitchen, fireplace and built-in work. Ark
-            Handyman is based in Ooltewah and serves homeowners across Hamilton County, TN.
+            Years of tile, bathroom, kitchen and fireplace work taught me that the details
+            matter. These projects show the care I bring to every job today, from small repairs
+            to finishing touches, for homeowners in Ooltewah and across Hamilton County, TN.
           </p>
           <nav aria-label="Gallery sections" className="mt-8 flex flex-wrap justify-center gap-3">
             {galleryGroups.map((group) => (
@@ -189,8 +190,8 @@ export default function GalleryPage() {
       </section>
 
       <CTABanner
-        title="Have a Project Like One of These?"
-        subtitle="Describe the work over the phone and get a free estimate."
+        title="Have a Project in Mind?"
+        subtitle="From small repairs to finishing touches, describe the work over the phone and get a free estimate."
         ctaText="Get a Phone Estimate"
       />
     </>
