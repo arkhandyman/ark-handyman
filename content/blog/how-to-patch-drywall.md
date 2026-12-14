@@ -3,7 +3,7 @@ title: "How to Patch a Drywall Hole Like a Pro"
 date: "2025-04-10"
 description: "From nail holes to fist-sized gaps, here's how professionals approach drywall repair — and the mistakes most DIYers make along the way."
 category: "Drywall Tips"
-image: "/images/fine-woodwork-portfolio.webp"
+image: "/images/fine-woodwork-portfolio-upright.webp"
 imageAlt: "Smooth drywall patch blending seamlessly into a wall in a Hamilton County, TN home"
 ---
 

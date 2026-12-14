@@ -3,7 +3,7 @@ title: "Why Ooltewah Homeowners Keep Calling Ark Handyman"
 date: "2025-03-01"
 description: "There's no shortage of contractors in Hamilton County. Here's why homeowners in Ooltewah, Collegedale, and East Brainerd keep coming back — and what that means for how we work."
 category: "Local Community"
-image: "/images/kitchen-lighting-install-portfolio.webp"
+image: "/images/kitchen-lighting-install-portfolio-upright.webp"
 imageAlt: "Kitchen lighting installation completed by Ark Handyman in Ooltewah, TN"
 ---
 

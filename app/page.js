@@ -105,8 +105,8 @@ export default function HomePage() {
             {[
               { src: '/images/tile-backsplash-portfolio.webp', alt: 'Tile backsplash installation completed by Ark Handyman in Hamilton County, TN' },
               { src: '/images/tile-floor-portfolio.webp', alt: 'Tile floor installation completed by Ark Handyman in Ooltewah, TN' },
-              { src: '/images/fine-woodwork-portfolio.webp', alt: 'Fine woodwork trim repair completed by Ark Handyman in Hamilton County, TN' },
-              { src: '/images/kitchen-lighting-install-portfolio.webp', alt: 'Kitchen lighting installation completed by Ark Handyman in Ooltewah, TN' },
+              { src: '/images/fine-woodwork-portfolio-upright.webp', alt: 'Fine woodwork trim repair completed by Ark Handyman in Hamilton County, TN' },
+              { src: '/images/kitchen-lighting-install-portfolio-upright.webp', alt: 'Kitchen lighting installation completed by Ark Handyman in Ooltewah, TN' },
             ].map(({ src, alt }) => (
               <figure
                 key={src}
