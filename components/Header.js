@@ -54,6 +54,9 @@ export default function Header() {
             </div>
           </div>
 
+          <Link href="/gallery" className="hover:text-ark-yellow transition-colors">
+            Gallery
+          </Link>
           <Link href="/about" className="hover:text-ark-yellow transition-colors">
             About
           </Link>
@@ -144,6 +147,13 @@ export default function Header() {
               </div>
             )}
 
+            <Link
+              href="/gallery"
+              onClick={() => setMobileOpen(false)}
+              className="py-2 px-3 rounded-lg hover:bg-white/10 transition-colors"
+            >
+              Gallery
+            </Link>
             <Link
               href="/about"
               onClick={() => setMobileOpen(false)}

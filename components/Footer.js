@@ -77,6 +77,7 @@ export default function Footer() {
             <ul className="flex flex-col gap-2">
               {[
                 { href: '/', label: 'Home' },
+                { href: '/gallery', label: 'Project Gallery' },
                 { href: '/about', label: 'About Us' },
                 { href: '/blog', label: 'Blog' },
                 { href: '/faq', label: 'FAQ' },

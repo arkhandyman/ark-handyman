@@ -5,6 +5,7 @@ import { getAllPosts } from '@/lib/blog'
 // Using a fixed date (not new Date()) prevents Google from thinking
 // every page changed on every build.
 const SITE_UPDATED = '2025-04-25'
+const GALLERY_UPDATED = '2026-12-14'
 
 export default function sitemap() {
   const base = siteConfig.url
@@ -27,6 +28,12 @@ export default function sitemap() {
       lastModified: SITE_UPDATED,
       changeFrequency: 'monthly',
       priority: 0.9,
+    },
+    {
+      url: `${base}/gallery`,
+      lastModified: GALLERY_UPDATED,
+      changeFrequency: 'monthly',
+      priority: 0.8,
     },
     {
       url: `${base}/faq`,
